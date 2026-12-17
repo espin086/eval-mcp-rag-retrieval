@@ -85,6 +85,7 @@ Planning stage: the repository holds the project-template scaffold and the OpenS
 ### Read next
 
 - [OpenSpec change 0001](openspec/changes/0001-mcp-retrieval-evals/proposal.md): proposal, design, specs and tasks
+- [OpenSpec change 0002](openspec/changes/0002-sample-retrieval-target/proposal.md): sample target on Bedrock Knowledge Bases with S3 Vectors, plus the MultiHop-RAG benchmark
 - [CONTRIBUTING](CONTRIBUTING.md), [CHANGELOG](CHANGELOG.md) and [SECURITY](SECURITY.md)
 - [Runbooks](docs/runbooks/README.md), [Releasing](docs/RELEASING.md), [Observability](docs/OBSERVABILITY.md)
 
