@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "eval-mcp-rag-retrieval"
 dynamic = ["version"]
-description = "Project template: Python CLI + library, Docker image, PyPI release, OpenSpec-gated changes, Claude and Codex harness."
+description = "Evaluation framework for MCP-based context retrieval: IR metrics, Amazon Bedrock judges and CI quality gates."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
