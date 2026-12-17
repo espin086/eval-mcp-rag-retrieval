@@ -9,6 +9,9 @@ PyPI publishes that version (see `docs/RELEASING.md`).
 
 ### Added
 
+- OpenSpec change `0002-sample-retrieval-target`: plan for a sample retrieval target (Bedrock
+  Knowledge Base on S3 Vectors, Lambda, API Gateway, MCP bridge) and a MultiHop-RAG case loader
+  (planning only).
 - OpenSpec change `0001-mcp-retrieval-evals`: proposal, design, ten capability specs and the task
   plan for the MCP retrieval evaluation framework (planning only; no evaluation code yet).
 
