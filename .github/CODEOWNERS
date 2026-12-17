@@ -1,0 +1,7 @@
+# Sole maintainer today. Reviews are not required by the ruleset; this routes requests.
+# One line per area, so a project with more than one maintainer edits owners, not structure.
+*                                   @espin086
+/.github/                           @espin086
+/deploy/                            @espin086
+/openspec/                          @espin086
+/src/eval_mcp_rag_retrieval/telemetry.py  @espin086
